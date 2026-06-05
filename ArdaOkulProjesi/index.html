@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Veri Tabanı Projesi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">Arda Öztürk Veri Tabanı Projesi</div>
+    </header>
+
+    <main>
+        <div id="auth-section" class="auth-card">
+            <h2>Hesabınıza Giriş Yapın</h2>
+            <input type="email" id="email" placeholder="E-posta Adresi">
+            <input type="password" id="password" placeholder="Şifre">
+            
+            <div class="button-group">
+                <button id="btnLogin">Giriş Yap</button>
+                <button id="btnRegister">Kaydol</button>
+            </div>
+            
+            <div id="status-message"></div>
+        </div>
+
+        <div id="user-section" class="auth-card" style="display: none;">
+            <h2 id="user-email"></h2>
+            <p class="success-text">Sitemize başarıyla giriş yaptınız</p>
+            <button id="btnLogout">Çıkış Yap</button>
+        </div>
+    </main>
+
+    <script type="module" src="app.js"></script>
+</body>
+</html>
